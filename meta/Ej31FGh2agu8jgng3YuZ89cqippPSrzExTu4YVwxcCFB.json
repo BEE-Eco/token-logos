@@ -1,0 +1,16 @@
+{
+  "name": "BONT",
+  "symbol": "BONT",
+  "description": "BONT TEST TOKEN",
+  "image": "https://bee-eco.github.io/token-logos/meta/Ej31FGh2agu8jgng3YuZ89cqippPSrzExTu4YVwxcCFB.png",
+  "attributes": [],
+  "properties": {
+    "files": [
+      {
+        "uri": "https://bee-eco.github.io/token-logos/meta/Ej31FGh2agu8jgng3YuZ89cqippPSrzExTu4YVwxcCFB.png",
+        "type": "image/png"
+      }
+    ],
+    "category": "image"
+  }
+}
